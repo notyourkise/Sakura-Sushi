@@ -26,7 +26,7 @@ export default function Home() {
         loop: false,
         autoplay: true,
         // Put your LottieFiles JSON in /public as splash.json OR replace with a URL
-        path: '/sushi.json',
+        path: '/Sushi.json',
       })
 
       const hide = () => setSplashVisible(false)
