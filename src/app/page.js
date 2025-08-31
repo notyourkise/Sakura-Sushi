@@ -1,12 +1,11 @@
 'use client'
-
 import Image from 'next/image'
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-black text-white overflow-hidden relative">
       {/* Video Background Hero Section */}
-      <div className="relative h-screen w-full">
+  <div id="hero" className="relative h-screen w-full">
         {/* Video Background */}
         {/* Fallback background */}
         <div className="absolute inset-0 bg-gradient-to-b from-gray-900 to-black z-0"></div>
@@ -129,59 +128,35 @@ export default function Home() {
         </div>
       </div>
       
-      {/* Middle Navigation Section */}
-      <div className="relative bg-black py-16">
-        {/* Logo */}
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-6xl font-bold text-white tracking-wider">
-            <span className="inline-block border-2 border-white px-6 py-2">匠</span>
-          </h2>
-          <p className="text-white text-sm tracking-widest mt-2">寿司</p>
-        </div>
-        
-        {/* Navigation Menu */}
-        <nav className="max-w-6xl mx-auto px-4">
-          <ul className="flex flex-wrap justify-center items-center gap-8 md:gap-16 text-white">
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                匠の寿司
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                伝統
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                店舗案内
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                おまかせコース
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                ご予約
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-yellow-400 transition-colors duration-300 text-lg md:text-xl tracking-wider">
-                職人募集
-              </a>
-            </li>
-          </ul>
-        </nav>
-        
-        {/* Decorative elements for middle section */}
-        <div className="absolute top-5 left-10 w-20 h-20 border border-gray-600 opacity-30 transform rotate-45"></div>
-        <div className="absolute bottom-5 right-10 w-16 h-16 border border-gray-600 opacity-30 rounded-full"></div>
-      </div>
+      {/* Navbar di bawah video (sticky) */}
+  <nav className="sticky top-0 z-50 -mt-12 md:-mt-16 bg-black/70 backdrop-blur supports-[backdrop-filter]:bg-black/50">
+  <div className="max-w-7xl mx-auto px-4 h-16 flex items-center gap-4 md:gap-6">
+    <a href="#hero" className="flex items-center gap-3 md:gap-4 flex-shrink-0" aria-label="Go to hero">
+      <Image
+        src="/logo.png"
+        alt="寿司匠ロゴ"
+        width={48}
+        height={48}
+        className="w-10 h-10 md:w-12 md:h-12 object-contain"
+        priority
+      />
+    </a>
+    <div className="flex-1 flex justify-center">
+      <ul className="flex items-center gap-6 md:gap-10 text-base md:text-lg tracking-wider font-medium whitespace-nowrap overflow-x-auto text-center">
+        <li><a href="#about" className="hover:text-yellow-400">について</a></li>
+        <li><a href="#history" className="hover:text-yellow-400">歴史</a></li>
+        <li><a href="#shop" className="hover:text-yellow-400">買い物</a></li>
+        <li><a href="#news" className="hover:text-yellow-400">消息</a></li>
+        <li><a href="#faq" className="hover:text-yellow-400">よくある質問</a></li>
+        <li><a href="#careers" className="hover:text-yellow-400">八雲で働く</a></li>
+      </ul>
+    </div>
+    <div aria-hidden className="w-6 md:w-8 flex-shrink-0" />
+  </div>
+</nav>
       
-      {/* Content Section */}
-      <div className="relative bg-gradient-to-b from-black to-gray-900 py-20">
+  {/* Content Section */}
+  <div id="about" className="relative scroll-mt-28 md:scroll-mt-32 bg-gradient-to-b from-black to-gray-900 py-20">
         <div className="max-w-4xl mx-auto px-4 text-center">
                       <h3 className="text-3xl md:text-4xl font-bold text-white mb-8 tracking-wider">
               職人の技と、新鮮な味を
